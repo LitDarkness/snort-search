@@ -1,0 +1,13 @@
+*.exe
+*.obj
+*.o
+__pycache__/
+.vscode/
+.idea/
+src/v8/solver
+src/v8/test_help
+src/v8/test_ring
+src/v8/test_solver
+src/v8/verify
+data/prior.search.state.1
+docs/OpeningMap9-while-running.html
