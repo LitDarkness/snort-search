@@ -44,4 +44,5 @@ The binary files and intermediate benchmark directories are intentionally omitte
 
 ## License
 
-No license has been selected yet. Choose one before publishing if you want others to reuse the code.
+This project is licensed under the [MIT License](LICENSE).
+
